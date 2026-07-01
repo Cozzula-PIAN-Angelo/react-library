@@ -2,9 +2,6 @@ import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import Form from "react-bootstrap/Form";
-import Button from "react-bootstrap/Button";
-import InputGroup from "react-bootstrap/InputGroup";
-import books from "../dati/fantasy.json";
 
 function NavbarRender(props) {
   return (
@@ -20,14 +17,14 @@ function NavbarRender(props) {
             placeholder="Cerca un libro..."
           />
         </Form.Group>
-        <Nav className="">
+        <Nav>
           <Nav.Link href="#home" className="text-white">
             Shop
           </Nav.Link>
-          <Nav.Link className="text-secondary" href="#features">
+          <Nav.Link className="text-secondary" href="#about">
             About
           </Nav.Link>
-          <Nav.Link className="text-secondary" href="#pricing">
+          <Nav.Link className="text-secondary" href="#browse">
             Browse
           </Nav.Link>
         </Nav>
